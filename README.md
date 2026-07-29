@@ -1,7 +1,6 @@
 # Healthcare Analytics Platform + AI Insights Assistant
 
-A portfolio project built for a Junior Data Analyst interview at Andalusia Hospitals. Demonstrates a full analytics workflow (SQL, Python, Power BI) plus a scoped, honestly-evaluated AI assistant layer (RAG, Embeddings, local LLM).
-
+A personal portfolio project exploring healthcare operations data — a full analytics workflow (SQL, Python, Power BI) plus a scoped, honestly-evaluated AI assistant layer (RAG, Embeddings, local LLM).
 ## Project philosophy
 
 **Data Analytics first, AI second.** Module 1 works fully on its own — real relational design, real SQL, a real dashboard. Module 2 is a value-add layer, not the centerpiece, and every AI technology included had to answer "why does this specific feature need this specific tool." Technologies that didn't clear that bar (LangGraph, full Agentic AI, AI Orchestration) were deliberately left unbuilt and are discussed in the interview as informed scope decisions, not gaps.
