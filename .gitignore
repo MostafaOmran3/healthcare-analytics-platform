@@ -3,3 +3,8 @@ venv/
 data/raw/*.csv
 __pycache__/
 *.pyc
+ai_assistant/chroma_db/
+.vs/
+*.ssmssln
+*.suo
+tempCodeRunnerFile.py

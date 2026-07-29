@@ -9,3 +9,7 @@ anthropic
 langchain
 langchain-anthropic
 python-dotenv
+pyodbc
+sqlalchemy
+sentence_transformers
+requests
